@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E.5 Praktikum HTML &amp; CSS Layouting — EduPortal IMK</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">EduPortal IMK</div>
+    <nav class="main-nav" aria-label="Navigasi Utama">
+      <a href="#box-model">Box Model</a>
+      <a href="#positioning">Positioning</a>
+      <a href="#responsive">Responsive</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="box-model" class="card">
+      <h1>Praktikum E.5: Box Model, Overflow, Positioning &amp; Media Queries</h1>
+      <p>
+        Halaman ini merangkum penerapan CSS eksternal, Box Model dengan <code>box-sizing: border-box</code>,
+        pengendalian <code>overflow</code>, lima nilai <code>position</code> (dari video Kelas Terbuka), serta
+        tata letak responsif berbasis <em>Mobile-First</em>.
+      </p>
+      <div class="overflow-demo" tabindex="0">
+        <strong>Demo Overflow Terkendali:</strong> Teks panjang atau tabel lebar dibatasi di dalam kontainer ini
+        (<code>overflow-x: auto</code>) agar seluruh halaman bebas <em>horizontal overflow</em>.
+      </div>
+    </section>
+
+    <section id="positioning" class="card">
+      <h2>Demonstrasi CSS Position (Ref: Kelas Terbuka Ep. 01)</h2>
+      <div class="position-stage">
+        <div class="box box-static">Static (Normal Flow)</div>
+        <div class="box box-relative">Relative (top/left dari posisi awal)</div>
+        <div class="box box-absolute">Absolute (badge pojok)</div>
+      </div>
+    </section>
+
+    <section id="responsive" class="card">
+      <h2>Grid Responsif (Mobile-First)</h2>
+      <div class="grid-demo">
+        <article class="mini-card">
+          <h3>Box Model</h3>
+          <p>Menghitung content, padding, dan border secara konsisten.</p>
+        </article>
+        <article class="mini-card">
+          <h3>Sticky &amp; Fixed</h3>
+          <p>Header tetap mudah diakses tanpa menutupi konten utama.</p>
+        </article>
+        <article class="mini-card">
+          <h3>Media Queries</h3>
+          <p>Beradaptasi dari layar 375px hingga 1440px.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <button type="button" class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    Ke Atas
+  </button>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Program Studi Pendidikan Informatika — Universitas Hamzanwadi</p>
+  </footer>
+</body>
+</html>
